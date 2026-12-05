@@ -1960,7 +1960,10 @@ In addition to measurement errors, further deviations arise from the approximati
 \end{figure}
 
 \subsection{Monthly Sky Chats}
-\vspace{2cm}
+\begin{defi}
+For monthly star charts in Bangla head here --\\ \url{https://rajit13.github.io/astro-bangla-dict.html#bn-star-names}. 
+\end{defi} 
+\vspace{1cm}
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9 \linewidth]{jan-feb.png}
@@ -2694,16 +2697,22 @@ If the aperture ratio is large, near unity, one has a powerful, ``fast'' telesco
 So for a given telescope, changing the eyepiece to another with a lower focal length will increase the magnification.
 \begin{defi}
 	\[\text{Magnification}=\frac{\text{Telescope focal length}}{\text{Eyepiece focal length}}=\frac{\text{Aperture}\times \text{Focal Ratio}}{\text{Eye Piece Focal Length}}\]
-\end{defi} 
+\end{defi}
+\vspace{0.5cm} 
 \textbf{4. Field of View}\\
 
-In general, the field of view (FOV) describes the area of a target (measured as an angle from the location of viewing) that can be seen on the chip of a CCD-camera or when looking through an eyepiece.\\
+In general, the field of view (FOV) describes the area of a target (measured as an angle from the location of viewing) that can be seen on the chip of a CCD-camera or when looking through an eyepiece.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.9\linewidth]{fov_arrows.pdf}
+\end{figure}
 
 \underline{\textsf{Equation of FOV}}\\
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.9\linewidth]{FOV1.png}
+	\includegraphics[width=0.7\linewidth]{FOV1.png}
 \end{figure}
 \begin{defi}
 	\[\text{FoV[deg]}= \omega \times t \times \cos(\text{declination})=\frac{360^\circ}{23^h56^m4^s.1}\times t\times \cos\delta\]
@@ -2713,7 +2722,7 @@ If the star passes through the chord of the field of view, you can measure the m
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.9\linewidth]{FOV2.png}
+	\includegraphics[width=0.7\linewidth]{FOV2.png}
 \end{figure}
 
 \textsf{Actual/True field of view (TFOV):} the angular size of the amount of sky that can	be seen through an eyepiece when used with a particular telescope, producing a specific magnification. It is typically between one tenth of a degree, and two degrees.\\ 
@@ -2770,6 +2779,7 @@ When the finder and the telescope both are lined up on the same point on your ta
 	\includegraphics[width=0.8\linewidth]{finderscope.png}
 	\caption{Left: Finderscope FOV and marking, Right: A typical finderscope.}
 \end{figure}
+\clearpage
 \textbf{7. Telescope Mount}\\
 
 There are two main types of telescope mount – equatorial and altitude-azimuth (``alt-az'')– with many variations.\\
@@ -2791,20 +2801,22 @@ and,
 Note that, in the second equation, if the altitude (a) approaches $90^\circ$, the azimuth (A) approaches infinity. What this means, of course, is that for an object which passes through the zenith, as it does so, its azimuth jumps instantaneously from $90^\circ$ East to $90^\circ$ West (or from $90^\circ$ to $270^\circ$). In practice, it means that for objects near the zenith, it is very difficult to transform quickly enough and accurately enough from equatorial to horizontal co-ordinates and a small patch of sky near the zenith is effectively inaccessible, even though the telescope can easily point there. Simple observing program planning should avoid problems from this source.\\
 
 
-\begin{wrapfigure}{r}{0.5\linewidth}
-	\centering
-	\includegraphics[width=\linewidth]{fieldrot.eps}
-	\vspace{-1.5cm}
-	\caption{Field Rotation: Alt-Az and Equatorial Mounts}
-\end{wrapfigure}
-
 \textbf{8. Field Rotation}\\
 
 Alt-az mounts are to be avoided due to a phenomenon
 known as field rotation. Field rotation occurs due to
 the design of the alt-az mount. One axis, the azimuth
 axis, rotates around a vertical line passing from the
-center of the telescope to the zenith (left to right). The altitude axis rotates about a horizontal axis (up and down). Both axes must rotate at different rates to maintain the object in the field of view (FOV). As the Earth rotates about its axis, the central object in the field of view will remain centered but other objects in the FOV will appear to rotate with elapsed time. Field Rotation is an undesirable effect on time-exposure astrophotographs caused when an ``Alt-Az" (``altitude-azimuth" or alt-azimuth) mount (sometimes called a ``Dobsonian" or ``fork mount") is used to hold and point a telescope with a camera. It is also sometimes called Frame Rotation because the objects framed by the photograph seem to have rotated while the picture was taken.\\
+center of the telescope to the zenith (left to right). The altitude axis rotates about a horizontal axis (up and down). Both axes must rotate at different rates to maintain the object in the field of view (FOV). As the Earth rotates about its axis, the central object in the field of view will remain centered but other objects in the FOV will appear to rotate with elapsed time. Field Rotation is an undesirable effect on time-exposure astrophotographs caused when an ``Alt-Az" (``altitude-azimuth" or alt-azimuth) mount (sometimes called a ``Dobsonian" or ``fork mount") is used to hold and point a telescope with a camera. It is also sometimes called Frame Rotation because the objects framed by the photograph seem to have rotated while the picture was taken.
+
+\clearpage
+
+\begin{wrapfigure}{r}{0.5\linewidth}
+	\centering
+	\includegraphics[width=\linewidth]{fieldrot.eps}
+	\vspace{-1.5cm}
+	\caption{Field Rotation: Alt-Az and Equatorial Mounts}
+\end{wrapfigure}
 
 Let the FOV of the telescope be represented by a square and follow the motion of Sagittarius as it rises in the east. Because the alt-az mount can only move around the azimuth axis and the up and down
 on the altitude axis, the FOV remains fixed with the bottom parallel to the horizon. The objects in the sky, however, are rotating around the celestial pole star, Polaris. So asterisms and binary stars appear to rotate in the FOV. An equatorial mounted telescope does not suffer field rotation because the telescope is polar aligned and the FOV does not remain horizontal as it tracks; the telescope rotates. So the FOV matches the rotation of the object and it remains in the same fixed position.\\
@@ -3991,7 +4003,10 @@ This site has many features too. You can track satellites and make sky maps for 
 \item \textbf{Skymaps.com} -- \url{www.skymaps.com/}\\
 They provide monthly free sky maps based on North/South/Equator.
 \item \textbf{My IOAA Notes} -- \url{https://rajit13.github.io/olympiad.html#notes}\\
-I have several highly curated notes on Olympiad Astronomy worth checking! 
+I have several highly curated notes on Olympiad Astronomy worth checking!
+\item\textbf{Bangla Star Charts Maker} [by Me!] -- \url{https://rajit13.github.io/bangla-sky-map.html}\\
+Create your own star charts with Bangla names inspired by Your Sky!
+ 
 \end{enumerate}
 
 
